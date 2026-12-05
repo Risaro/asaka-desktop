@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<g id="topleft"><path d="M0 10 Q0 0 10 0 V10Z" fill="#151515" fill-opacity="0.62"/><path d="M0.7 10 Q0.7 0.7 10 0.7" fill="none" stroke="#c8c8c8" stroke-opacity=".23" stroke-width="1"/></g>
+<g id="top"><path d="M10 0 H22 V10 H10Z" fill="#151515" fill-opacity="0.62"/><path d="M10 0.7H22" fill="none" stroke="#c8c8c8" stroke-opacity=".23" stroke-width="1"/></g>
+<g id="topright"><path d="M22 0 Q32 0 32 10 H22Z" fill="#151515" fill-opacity="0.62"/><path d="M22 0.7Q31.3 0.7 31.3 10" fill="none" stroke="#c8c8c8" stroke-opacity=".23" stroke-width="1"/></g>
+<g id="left"><path d="M0 10 H10 V22 H0Z" fill="#151515" fill-opacity="0.62"/><path d="M0.7 10V22" fill="none" stroke="#c8c8c8" stroke-opacity=".23" stroke-width="1"/></g>
+<path id="center" d="M10 10 H22 V22 H10Z" fill="#151515" fill-opacity="0.62"/>
+<g id="right"><path d="M22 10 H32 V22 H22Z" fill="#151515" fill-opacity="0.62"/><path d="M31.3 10V22" fill="none" stroke="#c8c8c8" stroke-opacity=".23" stroke-width="1"/></g>
+<g id="bottomleft"><path d="M0 22 H10 V32 Q0 32 0 22Z" fill="#151515" fill-opacity="0.62"/><path d="M0.7 22Q0.7 31.3 10 31.3" fill="none" stroke="#c8c8c8" stroke-opacity=".23" stroke-width="1"/></g>
+<g id="bottom"><path d="M10 22 H22 V32 H10Z" fill="#151515" fill-opacity="0.62"/><path d="M10 31.3H22" fill="none" stroke="#c8c8c8" stroke-opacity=".23" stroke-width="1"/></g>
+<g id="bottomright"><path d="M22 22 H32 Q32 32 22 32Z" fill="#151515" fill-opacity="0.62"/><path d="M22 31.3Q31.3 31.3 31.3 22" fill="none" stroke="#c8c8c8" stroke-opacity=".23" stroke-width="1"/></g>
+<path id="mask-topleft" d="M0 10 Q0 0 10 0 V10Z" fill="#ffffff"/>
+<path id="mask-top" d="M10 0 H22 V10 H10Z" fill="#ffffff"/>
+<path id="mask-topright" d="M22 0 Q32 0 32 10 H22Z" fill="#ffffff"/>
+<path id="mask-left" d="M0 10 H10 V22 H0Z" fill="#ffffff"/>
+<path id="mask-center" d="M10 10 H22 V22 H10Z" fill="#ffffff"/>
+<path id="mask-right" d="M22 10 H32 V22 H22Z" fill="#ffffff"/>
+<path id="mask-bottomleft" d="M0 22 H10 V32 Q0 32 0 22Z" fill="#ffffff"/>
+<path id="mask-bottom" d="M10 22 H22 V32 H10Z" fill="#ffffff"/>
+<path id="mask-bottomright" d="M22 22 H32 Q32 32 22 32Z" fill="#ffffff"/>
+<rect id="hint-top-margin" x="35" y="0" width="10" height="10" fill="#ff00ff"/>
+<rect id="hint-bottom-margin" x="35" y="11" width="10" height="10" fill="#ff00ff"/>
+<rect id="hint-left-margin" x="35" y="22" width="10" height="10" fill="#ff00ff"/>
+<rect id="hint-right-margin" x="35" y="33" width="10" height="10" fill="#ff00ff"/>
+</svg>

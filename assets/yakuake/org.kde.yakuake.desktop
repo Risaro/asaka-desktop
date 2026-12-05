@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Yakuake
+Comment=ASAKA drop-down terminal
+Exec=yakuake
+TryExec=yakuake
+OnlyShowIn=KDE;
+StartupNotify=false
+Icon=yakuake

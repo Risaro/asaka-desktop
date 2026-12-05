@@ -1,0 +1,10 @@
+{
+  "KPlugin": {
+    "Id": "asaka-glass",
+    "Name": "ASAKA Glass",
+    "Description": "BELIAL monochrome with smoked-glass panels",
+    "Version": "1.0.0",
+    "License": "MIT"
+  },
+  "X-Plasma-API": "5.0"
+}

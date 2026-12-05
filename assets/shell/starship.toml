@@ -1,0 +1,45 @@
+"$schema" = "https://starship.rs/config-schema.json"
+add_newline = false
+command_timeout = 800
+format = """[╭─](#666666)$username$hostname$directory$git_branch$git_status$cmd_duration
+[╰─](#666666)$character"""
+palette = "belial"
+
+[palettes.belial]
+white = "#eeeeee"
+gray = "#acacac"
+dim = "#838383"
+
+[username]
+style_root = "bold white"
+style_user = "gray"
+format = "[$user]($style) "
+show_always = false
+
+[hostname]
+ssh_only = true
+style = "bold white"
+format = "[@$hostname]($style) "
+
+[directory]
+style = "bold white"
+truncation_length = 4
+read_only = " [RO]"
+read_only_style = "gray"
+
+[git_branch]
+symbol = "git:"
+style = "gray"
+
+[git_status]
+style = "gray"
+
+[cmd_duration]
+min_time = 1200
+style = "dim"
+format = " [· $duration]($style)"
+
+[character]
+success_symbol = "[❯](bold white)"
+error_symbol = "[×](bold gray)"
+vimcmd_symbol = "[❮](gray)"

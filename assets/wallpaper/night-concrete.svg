@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <title>ASAKA — Night Concrete</title>
+  <desc>A monochrome angular brutalist structure in semidarkness.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0.5" y2="1"><stop stop-color="#222"/><stop offset="1" stop-color="#090909"/></linearGradient>
+    <linearGradient id="slab" x2="0.15" y2="1"><stop stop-color="#565656"/><stop offset="1" stop-color="#202020"/></linearGradient>
+    <linearGradient id="face" x2="1" y2="0.7"><stop stop-color="#373737"/><stop offset="1" stop-color="#121212"/></linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1920v1080H0z"/>
+  <path fill="#191919" d="M0 765L1040 530l880 235v315H0z"/>
+  <path fill="#111" d="M0 944l1040-338 880 154v320H0z"/>
+  <path fill="url(#slab)" d="M288 951l498-726 314-133 479 198-343 158-255-113-443 648z"/>
+  <path fill="url(#face)" d="M1100 92l479 198v477l-343-135V448l343-158z"/>
+  <path fill="#1e1e1e" d="M981 335l255 113v184L754 910l-216 73z"/>
+  <path fill="#0c0c0c" d="M288 951l250 32 216-73 482-278 343 135-477 177-593 114z"/>
+  <path fill="none" stroke="#999" stroke-opacity=".22" stroke-width="2"
+        d="M288 951l498-726 314-133 479 198-343 158-255-113-443 648M1579 290v477M1236 448v184l343 135"/>
+  <path fill="none" stroke="#a9a9a9" stroke-opacity=".11"
+        d="M335 884l250 31m-197-108 249 31m-197-106 249 31m-196-109 248 31m-192-107 245 29m-192-106 246 28m-192-107 245 30m-191-107 244 30m-192-107 246 28"/>
+  <path fill="#080808" fill-opacity=".72" d="M0 1015l550 18 510-84 860-207v338H0z"/>
+  <g fill="#bcbcbc" fill-opacity=".7" font-family="DejaVu Sans Mono,monospace">
+    <text x="74" y="106" font-size="17" letter-spacing="9">A S A K A</text>
+    <path d="M74 126h208v1H74z"/>
+    <text x="74" y="155" font-size="10" letter-spacing="4">BELIAL / NIGHT CONCRETE</text>
+    <text x="1743" y="1024" font-size="11" letter-spacing="4">PLATE // 01</text>
+  </g>
+</svg>

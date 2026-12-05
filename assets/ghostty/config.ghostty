@@ -1,0 +1,33 @@
+# BELIAL / ASAKA Desktop
+font-family = JetBrainsMono Nerd Font Mono
+font-size = 12
+background = #0b0b0b
+foreground = #eeeeee
+background-opacity = @OPACITY@
+background-blur = @BLUR@
+selection-background = #dadada
+selection-foreground = #111111
+cursor-color = #ededed
+window-padding-x = 15
+window-padding-y = 12
+window-decoration = none
+window-theme = dark
+palette-generate = true
+palette = 0=#1a1a1a
+palette = 1=#a5a5a5
+palette = 2=#dddddd
+palette = 3=#c8c8c8
+palette = 4=#8e8e8e
+palette = 5=#b5b5b5
+palette = 6=#bebebe
+palette = 7=#e0e0e0
+palette = 8=#686868
+palette = 9=#c6c6c6
+palette = 10=#f0f0f0
+palette = 11=#dddddd
+palette = 12=#aeaeae
+palette = 13=#cdcdcd
+palette = 14=#d2d2d2
+palette = 15=#ffffff
+command = /usr/bin/zsh
+shell-integration = zsh
