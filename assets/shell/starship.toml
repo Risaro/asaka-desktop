@@ -1,8 +1,7 @@
 "$schema" = "https://starship.rs/config-schema.json"
 add_newline = false
 command_timeout = 800
-format = """[╭─](#666666)$username$hostname$directory$git_branch$git_status$cmd_duration
-[╰─](#666666)$character"""
+format = "$hostname$directory$git_branch$git_status $character"
 palette = "belial"
 
 [palettes.belial]

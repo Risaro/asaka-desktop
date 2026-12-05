@@ -1,6 +1,6 @@
 [Appearance]
 ColorScheme=BELIAL
-Font=JetBrainsMono Nerd Font Mono,12,-1,5,50,0,0,0,0,0
+Font=JetBrainsMono Nerd Font Mono,11,-1,5,50,0,0,0,0,0
 
 [General]
 Name=BELIAL

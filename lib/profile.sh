@@ -20,6 +20,10 @@ stage_profile() {
     relative=${file#"$ROOT/assets/theme/"}
     asset "theme/$relative" "$DATA_HOME/plasma/desktoptheme/asaka-glass/$relative"
   done < <(find "$ROOT/assets/theme" -type f -print0 | sort -z)
+  while IFS= read -r -d '' file; do
+    relative=${file#"$ROOT/assets/look-and-feel/"}
+    asset "look-and-feel/$relative" "$DATA_HOME/plasma/look-and-feel/io.asaka.desktop/$relative"
+  done < <(find "$ROOT/assets/look-and-feel" -type f -print0 | sort -z)
   asset wallpaper/metadata.json "$DATA_HOME/wallpapers/ASAKA/metadata.json"
   asset wallpaper/1920x1080.png "$DATA_HOME/wallpapers/ASAKA/contents/images/1920x1080.png"
 
@@ -33,6 +37,11 @@ stage_profile() {
   setting General ColorScheme BELIAL
   setting General AccentColor 216,216,216
   setting KDE widgetStyle Breeze
+  if [[ ! -s $CONFIG_HOME/plasma-org.kde.plasma.desktop-appletsrc ]]; then
+    setting KDE LookAndFeelPackage io.asaka.desktop
+  else
+    info 'Existing panel layout kept; enable Fit Content in the panel editor for the compact dock'
+  fi
   setting Icons Theme breeze-dark
 
   stage_file "$CONFIG_HOME/plasmarc"
@@ -75,8 +84,8 @@ ZRC
   stage_file "$CONFIG_HOME/konsolerc"
   setting 'Desktop Entry' DefaultProfile BELIAL.profile
   stage_file "$CONFIG_HOME/yakuakerc"
-  setting Window Width 74
-  setting Window Height 43
+  setting Window Width 58
+  setting Window Height 35
   setting Window Position 50
   asset yakuake/org.kde.yakuake.desktop "$CONFIG_HOME/autostart/org.kde.yakuake.desktop"
 }

@@ -53,7 +53,7 @@ for directory, opacity in {"": 0.62, "translucent": 0.62, "opaque": 1, "solid": 
     elements = [f'<path id="{name}" d="{d}" fill="#151515" fill-opacity="{opacity}"/>' for name, d in slices.items()]
     elements += [f'<path id="mask-{name}" d="{d}" fill="#ffffff"/>' for name, d in slices.items()]
     elements += [
-        f'<rect id="hint-{side}-margin" x="35" y="{i*11}" width="10" height="10" fill="#ff00ff"/>'
+        f'<rect id="hint-{side}-margin" x="35" y="{i*11}" width="9" height="{4 if side in ("top", "bottom") else 9}" fill="#ff00ff"/>'
         for i, side in enumerate(("top", "bottom", "left", "right"))
     ]
     # A one-pixel highlight along the inside of the top and bottom edges.

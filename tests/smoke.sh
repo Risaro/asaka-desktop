@@ -54,6 +54,9 @@ apply() (
 apply 0
 grep -q '^background-opacity = 0.76$' "$XDG_CONFIG_HOME/ghostty/config.ghostty"
 grep -q '^background-blur = true$' "$XDG_CONFIG_HOME/ghostty/config.ghostty"
+grep -q '^window-width = 74$' "$XDG_CONFIG_HOME/ghostty/config.ghostty"
+grep -q '^LookAndFeelPackage=io.asaka.desktop$' "$XDG_CONFIG_HOME/kdeglobals"
+grep -q '^Width=58$' "$XDG_CONFIG_HOME/yakuakerc"
 grep -q '^name=asaka-glass$' "$XDG_CONFIG_HOME/plasmarc"
 grep -q '^Keep=this$' "$XDG_CONFIG_HOME/kdeglobals"
 grep -q '^blurEnabled=true$' "$XDG_CONFIG_HOME/kwinrc"

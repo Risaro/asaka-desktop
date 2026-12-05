@@ -1,0 +1,10 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Id": "io.asaka.desktop",
+    "Name": "ASAKA Compact",
+    "Description": "Minimal laptop layout for the BELIAL profile",
+    "Version": "1.1.0",
+    "License": "MIT"
+  }
+}

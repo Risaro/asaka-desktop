@@ -17,8 +17,8 @@
 <path id="mask-bottomleft" d="M0 22 H10 V32 Q0 32 0 22Z" fill="#ffffff"/>
 <path id="mask-bottom" d="M10 22 H22 V32 H10Z" fill="#ffffff"/>
 <path id="mask-bottomright" d="M22 22 H32 Q32 32 22 32Z" fill="#ffffff"/>
-<rect id="hint-top-margin" x="35" y="0" width="10" height="10" fill="#ff00ff"/>
-<rect id="hint-bottom-margin" x="35" y="11" width="10" height="10" fill="#ff00ff"/>
-<rect id="hint-left-margin" x="35" y="22" width="10" height="10" fill="#ff00ff"/>
-<rect id="hint-right-margin" x="35" y="33" width="10" height="10" fill="#ff00ff"/>
+<rect id="hint-top-margin" x="35" y="0" width="9" height="4" fill="#ff00ff"/>
+<rect id="hint-bottom-margin" x="35" y="11" width="9" height="4" fill="#ff00ff"/>
+<rect id="hint-left-margin" x="35" y="22" width="9" height="9" fill="#ff00ff"/>
+<rect id="hint-right-margin" x="35" y="33" width="9" height="9" fill="#ff00ff"/>
 </svg>
